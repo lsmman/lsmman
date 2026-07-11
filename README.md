@@ -3,20 +3,20 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Enterprise+AI+Adoption+Coach;Building+AI+Agents+that+ship+to+production;LangGraph+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+Claude+Code;Backend+engineer+at+heart&font=Fira+Code&size=20&duration=3500&pause=800&center=true&vCenter=true&width=520&height=48&color=3B5BDB)](https://github.com/lsmman)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Enterprise+AI+Adoption+Coach;Building+AI+Agents+that+ship+to+production;LangGraph+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+Claude+Code&font=Fira+Code&size=20&duration=3500&pause=800&center=true&vCenter=true&width=520&height=48&color=3B5BDB)](https://github.com/lsmman)
 
 </div>
 
 ## 🙋‍♂️ About me
 
-**"Execution is authority."** — In an era where vibe-coding democratized execution, what became scarce is architectural thinking. I'm an **enterprise AI adoption coach** who carries both engineering and coaching in one person.
+I help companies actually adopt AI — as an engineer who builds production agents, and as a coach who trains the teams that will run them.
 
 - 🤖 **Freelance AI Agent Engineer** — designing & shipping production-grade agents (RAG pipelines, multi-agent workflows, MCP integrations) since May 2025
 - 🎓 **Instructor & Mentor** — trained **1,000+ professionals across 40+ companies** including Samsung & POSCO on LangChain/LangGraph, from concept to real-world deployment
 - 🏗️ Previously **AI Backend Developer @ MIDAS IT** (2022–2025) — built the backend of a large-scale AI competency assessment platform for hiring, engineered to survive recruiting-season traffic spikes
 - 🌱 **Open-source & community** — former OpenStack committee member; running a production-level AI Agent study group
 - 🎒 B.S. in Computer Software Engineering, Hanyang University · AWS SA Associate
-- 🧳 Off the keyboard: travel — enough to have once co-founded a travel-planning app (Retrip)
+- 🧳 Outside work: travel — once co-founded a travel-planning app (Retrip)
 
 ## 🚀 What I'm doing now
 
