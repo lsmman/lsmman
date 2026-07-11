@@ -9,7 +9,7 @@
 
 ## 🙋‍♂️ About me
 
-**"실행이 곧 권위다"** — In an era where vibe-coding democratized execution, what became scarce is architectural thinking. I'm an **enterprise AI adoption coach** who carries both engineering and coaching in one person.
+**"Execution is authority."** — In an era where vibe-coding democratized execution, what became scarce is architectural thinking. I'm an **enterprise AI adoption coach** who carries both engineering and coaching in one person.
 
 - 🤖 **Freelance AI Agent Engineer** — designing & shipping production-grade agents (RAG pipelines, multi-agent workflows, MCP integrations) since May 2025
 - 🎓 **Instructor & Mentor** — trained **1,000+ professionals across 40+ companies** including Samsung & POSCO on LangChain/LangGraph, from concept to real-world deployment
