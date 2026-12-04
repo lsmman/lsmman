@@ -1,5 +1,7 @@
 # Seunghyun Lim (Theo)
 
+![What I have worked on: research lab, startup, AI hiring platform, teaching, agents and open source](assets/career-map.svg)
+
 I help companies adopt AI — building production agents and coaching the teams that run them.
 
 Freelance AI Agent Engineer · FDE. Previously AI backend at MIDAS IT.
